@@ -4,21 +4,25 @@ A free skill for Claude and ChatGPT that makes a short vertical video for
 TikTok, Reels or Shorts from a chat. It needs a free
 [Clipwright.io](https://clipwright.io/free/content-factory?ref=gh-cf) account:
 the skill uses Clipwright's tools to find reels and render the video. A new
-account comes with 500 trial credits, no card.
+account comes with 500 trial credits, no card; an ad or a cartoon needs bought
+credits.
 
 ## What it does
 
 1. Connects your agent to Clipwright and checks your balance.
-2. Finds reels in your niche that took off this week, measured against each
+2. Finds reels in your niche that took off in the last week, measured against each
    creator's usual views.
 3. Writes your script on the mechanics of the reel you pick. You choose one of
    three openings.
 4. Shows the price before anything is spent and waits for your yes.
 5. Returns a link to the MP4 and a caption. The link expires after 7 days, so
-   download the file. You post the video yourself; the skill never posts.
+   download the file.
 
 After the first video it offers a week of videos from the same search and a
 weekly trend check on your saved niches.
+
+Videos made with it are on
+[clipwright.io/free/content-factory](https://clipwright.io/free/content-factory?ref=gh-cf).
 
 ## Install
 
@@ -28,17 +32,23 @@ weekly trend check on your saved niches.
   claude plugin install clipwright@clipwright
   ```
   Then run `/mcp`, choose `clipwright` and sign in.
+- **Codex:**
+  ```bash
+  codex plugin marketplace add seocombat/clipwright-mcp
+  codex plugin add clipwright@clipwright
+  ```
+  Then run `codex mcp login clipwright`, sign in and start a new session.
 - **Claude on the web or in Claude Desktop:** add the connector
   `https://mcp.clipwright.io/mcp` (Customize → Connectors → Add custom connector),
-  then upload [`content-factory/SKILL.md`](content-factory/SKILL.md) where
-  Claude's settings list your skills.
+  then upload
+  [the skill as a zip](https://clipwright.io/free/content-factory/content-factory.zip)
+  where Claude's settings list your skills. The zip is this repo's
+  [`content-factory`](content-factory) folder.
 - **ChatGPT:** add `https://mcp.clipwright.io/mcp` as a custom MCP server
   (chatgpt.com/plugins → Add), start a new chat and paste
   [`content-factory/SKILL.md`](content-factory/SKILL.md) as your first message.
 
 Then say "make my first video".
-
-More: [clipwright.io/free/content-factory](https://clipwright.io/free/content-factory?ref=gh-cf)
 
 ## License
 
