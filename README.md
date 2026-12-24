@@ -4,8 +4,9 @@ A free skill for Claude and ChatGPT that makes a short vertical video for
 TikTok, Reels or Shorts from a chat. It needs a free
 [Clipwright.io](https://clipwright.io/free/content-factory?ref=gh-cf) account:
 the skill uses Clipwright's tools to find reels and render the video. A new
-account comes with 500 trial credits, no card; an ad or a cartoon needs bought
-credits.
+account comes with 500 trial credits, no card. They cover a presenter video,
+a faceless video or one short phone-style ad; an ad cut from several clips or a
+cartoon needs bought credits.
 
 ## What it does
 
