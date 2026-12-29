@@ -45,9 +45,12 @@ Videos made with it are on
   [the skill as a zip](https://clipwright.io/free/content-factory/content-factory.zip)
   where Claude's settings list your skills. The zip is this repo's
   [`content-factory`](content-factory) folder.
-- **ChatGPT:** add `https://chatgpt.clipwright.io/mcp` as a custom MCP server
-  (chatgpt.com/plugins → Add), start a new chat and paste
-  [`content-factory/SKILL.md`](content-factory/SKILL.md) as your first message.
+- **ChatGPT on the web:** chatgpt.com/plugins → Add → Add custom MCP server.
+  Name it Clipwright, paste `https://chatgpt.clipwright.io/mcp` as the Server
+  URL and leave OAuth on. Scroll down, tick "I understand and want to
+  continue", press Create as a plugin, then install it and sign in. Start a
+  new chat and paste [`content-factory/SKILL.md`](content-factory/SKILL.md) as
+  your first message.
 
 Then say "make my first video".
 
